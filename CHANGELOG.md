@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.9 — 2026-12-05
+
+- Tracked Codex CLI is 0.174.0 (https://github.com/openai/codex/releases/tag/rust-v0.174.0). verify-app-server passed.
+- Tracked Grok CLI is 1.0.104 (https://x.ai/build/changelog). No bridge change.
+
 ## 1.8.8 — 2026-11-20
 
 - Last update before Grok 4.8 is released.
