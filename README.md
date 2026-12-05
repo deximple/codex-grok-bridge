@@ -57,6 +57,11 @@ the bridge runs. See Release history.
 
 What each recent version added. Older cuts are in `CHANGELOG.md`.
 
+### 1.8.9 — 2026-12-05
+
+- Tracked Codex CLI is 0.174.0 (https://github.com/openai/codex/releases/tag/rust-v0.174.0). verify-app-server passed.
+- Tracked Grok CLI is 1.0.104 (https://x.ai/build/changelog). No bridge change.
+
 ### 1.8.8 — 2026-11-20
 
 - Last update before Grok 4.8 is released.
@@ -154,7 +159,7 @@ The `.command` launcher resolves paths from its own location, so moving the
 folder does not require edits. Set `NODE=/path/to/node` if `node` is not on
 `PATH`.
 
-Verified against: Codex CLI 0.171.0 and Node 22. Tracked Grok CLI: 1.0.92.
+Verified against: Codex CLI 0.174.0 and Node 22. Tracked Grok CLI: 1.0.104.
 An app update that changes `CODEX_CLI_PATH` or the app-server protocol needs
 re-verification.
 
@@ -540,6 +545,11 @@ Codex `web_search`는 브리지가 실행하는 함수가 아니라 xAI 서버 �
 
 최근 버전이 더한 것입니다. 그 이전은 `CHANGELOG.md`에 있습니다.
 
+### 1.8.9 — 2026-12-05
+
+- 추적하는 Codex CLI는 0.174.0입니다 (https://github.com/openai/codex/releases/tag/rust-v0.174.0). verify-app-server를 통과했습니다.
+- 추적하는 Grok CLI는 1.0.104입니다 (https://x.ai/build/changelog). 브리지 변경은 없습니다.
+
 ### 1.8.8 — 2026-11-20
 
 - Grok 4.8 출시 전 마지막 업데이트입니다.
@@ -636,7 +646,7 @@ Codex `web_search`는 브리지가 실행하는 함수가 아니라 xAI 서버 �
 `.command` 런처는 자기 위치를 기준으로 경로를 잡으므로 폴더를 옮겨도 수정할
 필요가 없습니다. `PATH`에 `node`가 없으면 `NODE=/path/to/node`로 지정합니다.
 
-검증 버전: Codex CLI 0.171.0, Node 22. 추적 중인 Grok CLI: 1.0.92.
+검증 버전: Codex CLI 0.174.0, Node 22. 추적 중인 Grok CLI: 1.0.104.
 앱 업데이트가 `CODEX_CLI_PATH`나 app-server 프로토콜을 바꾸면 재검증이
 필요합니다.
 
